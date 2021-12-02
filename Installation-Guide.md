@@ -1,5 +1,4 @@
-## Installation Guide
-### Unity
+## Unity Install
 To add RUDE's logging capability to your own personal Unity project, start by navigating to Unity's Package Manager under the Window menu.
 
 [<img src="https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github/Install1.png" height="250" alt="Main Map"/>](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github/Install1.png)
@@ -43,5 +42,5 @@ Once dragged onto the object of your choosing, simply change the "Subject", "Obj
 
 Repeat the previous step for all Objects you'd like to be logged. Now, every time the current scene runs, a log file will automatically be created detailing every logging event that has been fired during runtime, including the exact time & date the event has occured.
 
-### Outside Unity
+## .NET Install
 At this time, Unity is the only supported platform for RUDE's logging capability, however alternative options are planned for future development. Check out the [Future Development page](https://github.com/vmasc-capabilities-lab/RUDE/wiki/Future-Development) for more info.
