@@ -78,3 +78,8 @@ Once an option is selected, the inspector will update with new fields based upon
 
 Once an EventsManager(RudeManager) is initialized and the above fields populated, you may begin attaching EventLogger scripts to objects within your project.
 
+## EventsLogger
+
+The EventsLogger script, when attached to an object will log information for a specific Unity Event. It logs using a custom .NET Logging Class with a focus on logging events for generic research purposes/needs.
+
+To use the EventLogger, attach it to a Unity Game Object that you wish to log the 
