@@ -1,4 +1,5 @@
 ## EventsManager
+
 The EventsManager manages all logging events and coordinates uploading too desired location. This is required at the root of your scene.
 
 To include an EventsManager in a scene there are two options:
@@ -24,7 +25,6 @@ Once you've added an EventManager(RudeManager) to an empty game object at the ro
         3. AWS S3
 
 Once an option is selected, the inspector will update with new fields based upon the users selection.
-
 #### Local
 
 ![EventsManager local option](sds) 
