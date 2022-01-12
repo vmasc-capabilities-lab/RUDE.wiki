@@ -93,7 +93,7 @@ To use the EventLogger, attach it to a Unity Game Object that you wish to add lo
 * Payload
     * Additional information tied to this event. This can be anything from a detail separating it from others logged, or a small description
 * Options
-    * Indicates when the event is fired. For example, "OnTriggerEnter" will fire any time the Subject enters another trigger during gameplay.
+    * Indicates which Unity Event you wish to log when it occurs. For example, "OnTriggerEnter" will fire any time the Subject enters another trigger during gameplay.
     * More on Unity Event System and Triggers can be found [here](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/EventSystem.html)
 
 
