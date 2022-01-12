@@ -5,7 +5,7 @@ The EventsManager manages all logging events and coordinates uploading too desir
 To include an EventsManager in a scene there are two options:
 1. Import RUDE’s custom prefab via Unity Package Manager
 
-![Import custom prefab](sds)
+![Import custom prefab](/github~/HowToUseImages/howtouse1.png)
 
 2. Create an empty game object with the name “RudeManager’ and attach EventsManager script to it
 EventsLogger will search for a game object with the name “RudeManager” to access the Logger Class object
