@@ -5,7 +5,8 @@ The EventsManager manages all logging events and coordinates uploading too desir
 To include an EventsManager in a scene there are two options:
 1. Import RUDE’s custom prefab via Unity Package Manager
 
-![Import custom prefab](/github~/HowToUseImages/howtouse1.png)
+
+![Import custom prefab](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse7.png)
 
 2. Create an empty game object with the name “RudeManager’ and attach EventsManager script to it
 EventsLogger will search for a game object with the name “RudeManager” to access the Logger Class object
@@ -13,7 +14,7 @@ EventsLogger will search for a game object with the name “RudeManager” to ac
 
 Once you've added an EventManager(RudeManager) to an empty game object at the root of your scene, you must populate the fields within the inspector (shown below)
 
-![EventsManager Inspector](sds)
+![EventsManager Inspector](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse2.png)
 
 * Session Name for Log
     * Unique string identifier for the log session.
@@ -27,7 +28,7 @@ Once you've added an EventManager(RudeManager) to an empty game object at the ro
 Once an option is selected, the inspector will update with new fields based upon the users selection.
 #### Local
 
-![EventsManager local option](sds) 
+![EventsManager local option](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse2.png) 
 
 * File Path To Write Logs To
     * The location you wish to store application log files to
@@ -44,7 +45,7 @@ Once an option is selected, the inspector will update with new fields based upon
 
 #### Azure Blob Storage
 
-![EventsManager azure option](sds) 
+![EventsManager azure option](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse3.png) 
 
 * Connection String
     * A connection string includes the authorization information required for your application to access data in an Azure Storage account at runtime using Shared Key authorization
@@ -61,7 +62,7 @@ Once an option is selected, the inspector will update with new fields based upon
 
 #### AWS S3
 
-![EventsManager was option](sds) 
+![EventsManager was option](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse4.png) 
 
 * Access Key
     * An access key grants programmatic access to AWS resources
@@ -84,7 +85,7 @@ The EventLogger script, when attached to an object will log information for a sp
 
 To use the EventLogger, attach it to a Unity Game Object that you wish to add logging functionality and populate the fields to match your needs.
 
-![EventLogger inspector](sds) 
+![EventLogger inspector](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse3.png) 
 
 * Verb
     * The action that has occurred
@@ -108,15 +109,18 @@ To demonstrate the use of the package, a VR demo scene was created, which can be
         * Version: 1.0.0-pre.06
     * XR Plugin Management
         * Version: 4.0.7
+    * TMP Essentials
+        * User will be prompted to download latest version
+    
 
 
-![Import Demo Scene UPM](sds)
+![Import Demo Scene UPM](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse7.png)
 
 Once imported into your project, there should now be a "Samples" folder in your project and within this you will find an assortment of files/folders needed for the demo scene. 
 
 To open up the scene, navigate to the Scenes folder and open up the scene "VR Test" (shown below)
 
-![VR Test](sds)
+![VR Test](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse6.png)
 
  
 Notes:
