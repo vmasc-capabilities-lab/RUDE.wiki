@@ -2,6 +2,7 @@
 
 The EventsManager manages all logging events and coordinates uploading too desired location. This is required at the root of your scene.
 
+### Usage 
 To include an EventsManager in a scene there are two options:
 1. Import RUDE’s custom prefab via Unity Package Manager
 
@@ -82,6 +83,8 @@ Once an EventsManager(RudeManager) is initialized and the above fields populated
 ## EventLogger
 
 The EventLogger script, when attached to an object will log information for a specific Unity Event. It logs using a custom .NET Logging Class with a focus on logging events for generic research purposes/needs.
+
+### Usage 
 
 To use the EventLogger, attach it to a Unity Game Object that you wish to add logging functionality and populate the fields to match your needs.
 
