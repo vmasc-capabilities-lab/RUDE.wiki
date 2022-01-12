@@ -1,1 +1,80 @@
-# How to Use
+## EventsManager
+The EventsManager manages all logging events and coordinates uploading too desired location. This is required at the root of your scene.
+
+To include an EventsManager in a scene there are two options:
+1. Import RUDE’s custom prefab via Unity Package Manager
+
+![Import custom prefab](sds)
+
+2. Create an empty game object with the name “RudeManager’ and attach EventsManager script to it
+EventsLogger will search for a game object with the name “RudeManager” to access the Logger Class object
+
+
+Once you've added an EventManager(RudeManager) to an empty game object at the root of your scene, you must populate the fields within the inspector (shown below)
+
+![EventsManager Inspector](sds)
+
+* Session Name for Log
+    * Unique string identifier for the log session.
+* Write Log to
+    * Where log files will be saved.
+    * Currently supports 3 options
+        1. Local
+        2. Azure Blob Storage
+        3. AWS S3
+
+Once an option is selected, the inspector will update with new fields based upon the users selection.
+
+#### Local
+
+![EventsManager local option](sds) 
+
+* File Path To Write Logs To
+    * The location you wish to store application log files to
+    * Must be Absolute path
+
+* File Type
+    * The type of file you wish to store the logs to
+    * 3 Options currently supported:
+        1. CSV
+        2. JSON
+        3. TEXT
+
+**Note:** If you wish to not save any log files, leave this option on Local with the "File Path to Write Logs To" empty.
+
+#### Azure Blob Storage
+
+![EventsManager azure option](sds) 
+
+* Connection String
+    * A connection string includes the authorization information required for your application to access data in an Azure Storage account at runtime using Shared Key authorization
+    * This can be found with your Azure Storage Account Access Keys
+
+
+* File Type
+    * The type of file you wish to store the logs to
+    * 3 Options currently supported:
+        1. CSV
+        2. JSON
+        3. TEXT
+
+
+#### AWS S3
+
+![EventsManager was option](sds) 
+
+* Access Key
+    * An access key grants programmatic access to AWS resources
+* Secret Access Key
+    * An access key grants programmatic access to AWS resource
+
+
+* File Type
+    * The type of file you wish to store the logs to
+    * 3 Options currently supported:
+        1. CSV
+        2. JSON
+        3. TEXT
+
+Once an EventsManager(RudeManager) is initialized and the above fields populated, you may begin attaching EventLogger scripts to objects within your project.
+
