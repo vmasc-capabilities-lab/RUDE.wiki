@@ -32,10 +32,10 @@ Once the "RudeManager" prefab is added to the scene, all that's left is to add t
 
 [<img src="https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github/Install8.png" height="150" alt="Main Map"/>](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github/Install8.png)
 
-Once dragged onto the object of your choosing, simply change the "Subject", "Object", & "Payload" fields to match your needs.
+Once dragged onto the object of your choosing, simply change the "Verb", "Object", & "Payload" fields to match your needs.
 * **Verb** is the action that has occurred.
-* **Object** is any additional information tied to this event. This can be anything from a detail separating it from others logged, or a small description.
-* **Payload** is what has been modified by the Verb.
+* **Object** is what has been modified by the Verb.
+* **Payload** is any additional information tied to this event. This can be anything from a detail separating it from others logged, or a small description.
 * **Option** indicates when the event is fired. For example, "OnTriggerEnter" will fire any time the Subject enters another trigger during gameplay.
 
 [<img src="https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github/Install9.png" height="125" alt="Main Map"/>](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github/Install9.png)
