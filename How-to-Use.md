@@ -82,4 +82,19 @@ Once an EventsManager(RudeManager) is initialized and the above fields populated
 
 The EventsLogger script, when attached to an object will log information for a specific Unity Event. It logs using a custom .NET Logging Class with a focus on logging events for generic research purposes/needs.
 
-To use the EventLogger, attach it to a Unity Game Object that you wish to log the 
+To use the EventLogger, attach it to a Unity Game Object that you wish to add logging functionality and populate the fields to match your needs.
+
+![EventLogger inspector](sds) 
+
+* Verb
+    * The action that has occurred
+* Object 
+    * What has been modified by the Verb
+* Payload
+    * Additional information tied to this event. This can be anything from a detail separating it from others logged, or a small description
+* Options
+    * Indicates when the event is fired. For example, "OnTriggerEnter" will fire any time the Subject enters another trigger during gameplay.
+    * More on Unity Event System and Triggers can be found [here](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/EventSystem.html)
+
+
+
