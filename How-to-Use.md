@@ -96,5 +96,30 @@ To use the EventLogger, attach it to a Unity Game Object that you wish to add lo
     * Indicates which Unity Event you wish to log when it occurs. For example, "OnTriggerEnter" will fire any time the Subject enters another trigger during gameplay.
     * More on Unity Event System and Triggers can be found [here](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/EventSystem.html)
 
+## VR Demo Scene
+
+To demonstrate the use of the package, a VR demo scene was created, which can be imported via the RUDE package in the Unity Package Manager. 
+
+### Requirements
+* Unity Packages
+    * RUDE
+        * Version: 1.0.0
+    * XR Interaction Toolkit
+        * Version: 1.0.0-pre.06
+    * XR Plugin Management
+        * Version: 4.0.7
+
+
+![Import Demo Scene UPM](sds)
+
+Once imported into your project, there should now be a "Samples" folder in your project and within this you will find an assortment of files/folders needed for the demo scene. 
+
+To open up the scene, navigate to the Scenes folder and open up the scene "VR Test" (shown below)
+
+![VR Test](sds)
+
+ 
+Notes:
+This scene was created using modified versions of the EventsManager and EventsLogger in order to communicate information with objects in the scene. This will change in future versions as they should use unmodified versions of the EventsManager and EventLogger.
 
 
