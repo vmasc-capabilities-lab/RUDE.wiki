@@ -9,7 +9,7 @@ To include an EventsManager in a scene there are two options:
 
 ![Import custom prefab](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/HowToUseImages/howtouse7.png)
 
-2. Create an empty game object with the name “RudeManager’ and attach EventsManager script to it
+2. Create an empty game object with the name “RudeManager’ and attach EventsManager script to it.
 EventsLogger will search for a game object with the name “RudeManager” to access the Logger Class object
 
 
