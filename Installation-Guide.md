@@ -7,7 +7,9 @@ From the Package Manager, click the "+" icon in the top left of the window. From
 
 [<img src="https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/Install2.png" height="175" alt="Main Map"/>](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/Install2.png)
 
-Copy and Paste RUDE's git url into the dialog box, then click "Add".
+Copy and Paste RUDE's git url into the dialog box, then click "Add". 
+
+* RUDE git url : https://github.com/vmasc-capabilities-lab/RUDE.git
 
 [<img src="https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/Install3.png" height="100" alt="Main Map"/>](https://github.com/vmasc-capabilities-lab/RUDE/blob/main/github%7E/Install3.png)
 
